@@ -1,0 +1,9 @@
+beir
+datasets
+tqdm
+jsonlines
+ollama
+notebook
+numpy
+torch
+transformers

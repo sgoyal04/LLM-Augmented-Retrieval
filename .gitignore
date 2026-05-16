@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+.env
+
+# Data and Outputs
+data/
+outputs/
+
+# OS specific
+.DS_Store
+**/ .DS_Store

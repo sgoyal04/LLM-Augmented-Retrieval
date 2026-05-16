@@ -1,0 +1,16 @@
+Dataset: arguana
+Recall@3: 0.4317
+Recall@10: 0.7610
+
+Dataset: fiqa
+Recall@3: 0.2468
+Recall@10: 0.3785
+
+Dataset: scidocs
+Recall@3: 0.0878
+Recall@10: 0.1668
+
+Dataset: scifact
+Recall@3: 0.6424
+Recall@10: 0.8289
+

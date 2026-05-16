@@ -1,0 +1,19 @@
+Contributions by Sanika Goyal:
+
+1. Studied the LLM Augmented paper and the BEIR Benchmark in detail to make sure we could reproduce the research results efficiently.
+
+2. Led the group by organizing meetings and managing the project scope. Beyond delegating tasks based on our strengths, 
+   I took responsibility for the final integration of all code and writing, reviewing each part to ensure they worked 
+   together as a cohesive system and maintained a consistent standard.
+
+3. Conducted an in-depth study of the BEIR interface codebase to figure out how to effectively use it with our setup, 
+   getting some brief assistance from Wesley on specific parts.
+
+4. Handled the data formatting to match the BEIR interface structure so that the datasets would run correctly.
+
+5. Drafted report of our project during various stages, including the abstract, milestones, and final submission.
+   I worked alongside Wesley and Chen to make sure our findings were explained clearly.
+
+6. Created the results and experiments section for our slides.
+
+7. Worked heavily on the final report to clearly and consicely describe our approach, experiment, result and conclusion.
